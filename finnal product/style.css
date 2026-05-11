@@ -1,0 +1,400 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: black;
+    /* background-color: black; */
+
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+
+}
+
+body {
+    background-color: black;
+}
+
+nav {
+    height: 40px;
+    display: flex;
+    padding: 0px 25px;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgb(250, 164, 164);
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+}
+
+.social-links a {
+    text-decoration: none;
+}
+
+.main {
+    display: flex;
+}
+
+.main .left {
+    width: 50%;
+    height: 600px;
+    /* border: 1px solid white; */
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    align-items: start;
+    /* border-bottom: ; */
+}
+
+.main .left h3 {
+    font-size: 20px;
+}
+
+.main .left h1 {
+    font-size: 70px;
+}
+
+
+.main .left span {
+    color: #C9A84B;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+.main .left p {
+    width: 80%;
+    font-size: 15px;
+    padding-left: 30ox;
+
+}
+
+.main .left .but {
+    display: flex;
+    gap: 20px;
+    padding: 50px;
+    
+}
+
+.main .left .but button {
+    padding: 20px 40px;
+    border-radius: 10px;
+    background-color: (224, 20, 255);
+    border-radius: 20px;
+    background-color: #C9A84B;
+}
+
+.main .left .rating {
+    display: flex;
+    gap: 100px;
+    padding: 50px;
+    justify-content: space-between;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+
+
+.main .right {
+    width: 50%;
+    height: 600px;
+    /* border: 1px solid gold; */
+    position: relative;
+}
+
+.main .right .img {
+    height: 20px;
+    width: 300px;
+}
+
+.main .right .image {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 400px;
+    width: 400px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+.main .right .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.img {
+    position: relative;
+    padding-left: 40%;
+    padding-top: 40%;
+    display: flex;
+    display: block;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.main .right span {
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 1000%;
+
+
+}
+
+.second-page {
+    height: 665px;
+    /* border: 5px solid green; */
+}
+
+.second-page h1 {
+    color: #C9A84B;
+    font-size: 50px;
+    text-align: center;
+}
+
+.second-page p {
+    font-size: 20px;
+    text-align: center;
+}
+
+.second-page .all-cards {
+    height: 80%;
+    margin-top: 43.5px;
+    /* border: black 3px solid; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.second-page .all-cards .card-box {
+    height: 400px;
+    width: 300px;
+    border-radius: 40px;
+    padding: 25px;
+
+
+
+
+    background-image: url('https://assets.myntassets.com/w_412,q_50,,dpr_3,fl_progressive,f_webp/assets/images/31967254/2025/5/28/ce4921d7-ffbd-415a-a86a-f1a9f660dfa71748427395103-WROGN-Men-Everyday-Sneakers-9461748427394718-1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.second-page .all-cards .card-box .middle {
+    margin-top: 40px;
+    text-align: left;
+    padding: 10px;
+}
+
+.second-page .all-cards .card-box .middle h3 {
+    font-size: 20px;
+    color: black;
+}
+
+.second-page .all-cards .card-box .middle h1 {
+    font-size: 40px;
+    color: black;
+    text-align:inherit
+}
+
+.third-page {
+    height: 665px;
+    /* border: 5px solid green; */  
+}
+  :root {
+  --gold: #d4af37;
+  --dark-bg: #0a0a0a;
+  --glass-bg: rgba;
+}
+
+.banner {
+  background-color: rgb(245, 239, 240);
+  color: white;
+  padding: 80px;
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  font-family: serif;
+  border-radius: 12px;
+}
+
+/* Text Content Styling */
+.content { max-width: 50%; }
+
+.tagline {
+  font-size: 12px;
+  letter-spacing: 7px;
+  color:black;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+h1 span { color: var(--gold); }
+
+.description {
+  color: black;
+  margin-bottom: 18px;
+  line-height: 1.8;
+}
+
+/* 3rd page spacing: paragraph (desc) before SHOP button */
+.third-page .desc {
+  margin-bottom: 18px;
+}
+
+.third-page .shop-btn {
+  margin-top: 10px;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: var(--gold);
+  color: black;
+  padding: 20px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  clip-path: var(--gold);
+}
+
+/* Countdown Styling */
+.countdown { 
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+
+.time-box {
+  background: var(--glass-bg);
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  min-width: 80px;
+  border: 2px solid black;
+}
+
+.time-box span {
+  font-size: 2rem;
+  color: var(--gol);
+  display: block;
+  position: relative;
+}
+
+.time-box p {
+  font-size: 10px;
+  margin-top: 15px;
+  color:black;
+
+}
+
+body {
+  background-color: rgb(246, 235, 237);
+  color: black;
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+}
+
+/* Newsletter Section */
+.newsletter {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.newsletter h2 {
+  font-size: 3rem;
+  font-family: serif; /* Use a serif font for the "luxury" look */
+}
+
+.newsletter h2 span {
+  font-style: italic;
+  color: #d4af37; /* Gold color */
+}
+
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.subscribe-form input {
+  background: #1a0a0a;
+  border: 1px solid black;
+  color: white;
+  padding: 15px 20px;
+  width: 300px;
+}
+
+.subscribe-form button {
+  background: linear-gradient(to right, #e2c07d, #c5a059);
+  border: none;
+  padding: 0 40px;
+  font-weight: bold;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+/* Footer Section */
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 10%;
+  border-top: 1px solid black;
+}
+
+.footer-col h3 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+
+.footer-col h4 {
+  font-size: 0.8rem;
+  color:black;
+  margin-bottom: 20px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: black;
+  cursor: pointer;
+}
+
+.socials span {
+  margin-right: 15px;
+  display: inline-block;
+  padding: 5px;
+  border: 1px solid whitesmoke;
+  border-radius: 4px;
+}
+
+
